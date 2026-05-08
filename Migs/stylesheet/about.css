@@ -1,0 +1,52 @@
+.about-page{
+    padding:120px 10% 60px;
+    display:flex;
+    justify-content:center;
+    background:#ffffff; /* white */
+}
+
+.container{
+    max-width:800px;
+    text-align:center;
+}
+
+
+.about-page h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#0a2540; /* dark blue */
+}
+
+
+.about-page p{
+    margin:10px 0;
+    line-height:1.6;
+    color:#555; /* soft dark */
+}
+
+
+.skills{
+    margin-top:20px;
+}
+
+.skills span{
+    display:inline-block;
+    background:#e6f0ff; /* light blue */
+    color:#0a2540;
+    padding:10px 20px;
+    margin:5px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+
+.skills span:hover{
+    background:#1e90ff; /* blue */
+    color:white;
+}
+
+
+nav a.active{
+    color:#1e90ff;
+    font-weight:bold;
+}

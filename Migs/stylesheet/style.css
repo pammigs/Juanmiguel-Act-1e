@@ -1,0 +1,180 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    background:#ffffff;
+    color:#0a2540;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0a2540;
+    z-index:1000;
+}
+
+/* LOGO */
+.logo{
+    color:#4da6ff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* NAVIGATION */
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+    font-size:16px;
+}
+
+nav a:hover,
+nav a.active{
+    color:#4da6ff;
+}
+
+/* HERO SECTION */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 10% 50px;
+    gap:50px;
+}
+
+/* HERO TEXT */
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-text span{
+    color:#1e90ff;
+}
+
+.hero-text h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:25px;
+    color:#555;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#1e90ff;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0a2540;
+}
+
+/* HERO IMAGE */
+.hero-img{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-img img{
+    width:350px;
+    height:350px;
+    object-fit:contain; /* SHOW WHOLE IMAGE */
+    background:#fff;
+    border-radius:20px;
+    border:5px solid #1e90ff;
+    padding:10px;
+}
+
+/* ABOUT SECTION */
+.about{
+    padding:80px 10%;
+    text-align:center;
+    background:#f4f8ff;
+}
+
+.about h2{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#0a2540;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* PROJECTS SECTION */
+.projects{
+    padding:80px 10%;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0a2540;
+    color:white;
+    margin-top:50px;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding-top:150px;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .hero-text h3{
+        font-size:24px;
+    }
+
+    .hero-img img{
+        width:280px;
+        height:280px;
+    }
+
+    nav a{
+        margin-left:12px;
+        font-size:14px;
+    }
+}
